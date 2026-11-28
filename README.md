@@ -79,8 +79,8 @@ And 3d print all the parts from the [printable directory](cad/printable):
 - 2x the [left drum](cad/drum/Left%20Drum.3mf)
 - 2x the [right drum](cad/drum/Right%20Drum.3mf)
 - 4x all the [numbers](cad/printables/numbers)
-- 2x the [bearing holder](cad/connectors/Bearings%20Holder.3mf)
-- 4x the [motor holder arm](cad/connectors/Motor%20Holder%20Arm.3mf)
+- 2x the [bearing holder](cad/printables/connectors/Bearings%20Holder.3mf)
+- 4x the [motor holder arm](cad/printables/connectors/Motor%20Holder%20Arm.3mf)
 - Optionally 4x each of the motor gaskets in the [connectors directory](cad/connectors)
 to prevent vibrations
 
