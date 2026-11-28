@@ -7,6 +7,8 @@
 	(title_block
 		(title "DrumTime")
 		(date "2026")
+		(rev "V1")
+		(company "M-Mrk")
 	)
 	(lib_symbols
 		(symbol "lcsc:0603Whitelight_C2290"
